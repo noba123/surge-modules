@@ -1,0 +1,10 @@
+#!name=傲软解锁
+#!desc=登录使用，魔法消除 【来源：https://ddgksf2013.top/scripts/apowersoft.vip.js｜原名：傲软抠图会员解锁@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
+#!category=ddgksf2013
+
+[Script]
+apowersoft.vip = type=http-response, pattern=^https?:\/\/.*aoscdn\.com\/base\/vip\/v\d\/vips, script-path=https://ddgksf2013.top/scripts/apowersoft.vip.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% *.aoscdn.com
+

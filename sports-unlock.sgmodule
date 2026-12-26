@@ -1,0 +1,9 @@
+#!name=运动解锁
+#!desc=Keep跑步健身——解锁VIP 【来源：https://raw.githubusercontent.com/89996462/Quantumult-X｜原名：运动解锁｜本地改动：仅改名，规则/脚本/MITM 原样保留】
+
+[Script]
+keep = type=http-response, pattern=^https:\/\/api\.gotokeep\.com, script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/keep.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% api.gotokeep.com
+

@@ -1,0 +1,6 @@
+#!name=家居兼容
+#!desc=Some HomeKit devices have issues with their protocol implementation, sending non-HTTP standard data after the standard HTTP requests, which causes Surge's HTTP engine to be unable to forward correctly. Enabling this will cause related requests to be handled using raw TCP processing. 【来源：Surge 内置｜原名：HomeKit Accessories Quirk｜本地改动：Surge 内置模块，仅改名存档】
+#!default=enabled
+
+[General]
+always-raw-tcp-keywords = %INSERT% "Content-Type: application/pairing+tlv8"

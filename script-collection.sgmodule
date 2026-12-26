@@ -1,0 +1,207 @@
+#!name=脚本合集
+#!desc=最后更新时间 2023-02-09 20:05 【来源：本地模块（iCloud/本地文件）｜原名：脚本合集｜本地改动：本地模块（iCloud/本地文件），仅改名存档】
+
+[Header Rewrite]
+# > Bing Ai
+//^https:\/\/www\.bing\.com\/search header-replace User-Agent "Mozilla/5.0 (iphone; Intel Mac OS X 10_12_6) AppleWebKit/537.36 Chrome/110.0 Safari/537.36 Edg/110.0"
+
+[Body Rewrite]
+# > TestFlight 限制 主机名：testflight.apple.com,  
+http-request ^https?:\/\/testflight\.apple\.com\/v\d\/accounts\/.+?\/install$ "storefrontId"\x20:\x20"\d{6}-\d{2},\d{2}" "storefrontId":"143441-19,29"
+# > WxPusher消息推送平台 底部广告
+//http-response ^https?:\/\/wxpusher.zjiecode.com\/api\/message '<p class="note">[\s\S]*?<\/body>' </body>
+# > 微信助手抖音解析接口
+//http-response ^http:\/\/api\.rcuts\.com\/Video\/DouYin\.php$ '.+("(video)?_?url"):\[("[^"]+")\].+' {"data":{$1:$3}}
+# > 慢慢买 去开屏
+http-response ^https?:\/\/apapia-sqk\.manmanbuy\.com\/index_json\.ashx splashAD customText123
+
+[General]
+# > 代理检测
+skip-proxy = %APPEND% www.baidu.com,yunbusiness.ccb.com,wxh.wo.cn,gate.lagou.com,www.abchina.com.cn,www.shanbay.com,login-service.mobile-bank.psbc.com,mobile-bank.psbc.com,id6.me,iosapps.itunes.apple.com
+always-real-ip = %APPEND% easy-login.10099.com.cn,*-update.xoyocdn.com,id6.me,open.e.189.cn
+# > Script-hub
+//force-http-engine-hosts = %APPEND% script.hub, *.script.hub
+# > HomeKit Accessories Quirk
+//always-raw-tcp-keywords = %INSERT% "Content-Type: application/pairing+tlv8"
+
+[Rule]
+# > 爱思啪道在开启vpn的状态下可安装app，surge、loon、quantumults等代理软件添加规则
+//DOMAIN,app.localhost.qaq.wiki,DIRECT
+# > ipdan开启vpn的状态下可安装app，surge、loon、quantumults等代理软件添加规则
+DOMAIN-SUFFIX,ipadn.localtest.me,DIRECT
+# > 网上国网直连
+DOMAIN,sgcc.com.cn,DIRECT
+# > 农行防止检测代理
+DOMAIN,msmp.abchina.com.cn,REJECT
+# > 微信公众号和小程序广告
+# DOMAIN-SUFFIX,wxs.qq.com,REJECT,extended-matching
+# > 小米运动 登录域名
+DOMAIN,api-user.huami.com,Proxy
+DOMAIN,account.huami.com,Proxy
+# > REX 代理
+DOMAIN-SUFFIX,hanime1.me,United States
+DOMAIN-SUFFIX,hembed.com,United States
+DOMAIN-SUFFIX,iili.io,United States
+# > Jsbox Erots 商店代理
+DOMAIN,lc.liuguogy.com,Proxy
+# > Safari 防跳转
+DOMAIN,app-site-association.cdn-apple.com,REJECT,pre-matching
+# > 迅雷 去开屏+横幅
+URL-REGEX,https?:\/\/adapi\.izuiyou\.com\/,REJECT
+URL-REGEX,^https?:\/\/api-shoulei-ssl\.xunlei\.com\/flowhub\/v\d\/slots:batchGet,REJECT
+# > 粉象生活 开屏
+URL-REGEX,^https:\/\/api\.fenxianglife\.com\/njia\/index\/popup\/v2,REJECT
+# > 京东 去广告
+URL-REGEX,^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=(deliverLayer|getTabHomeInfo|orderTrackBusiness|personinfoBusiness|start),REJECT
+URL-REGEX,^https:\/\/m\.360buyimg\.com\/mobilecms\/s(?:1125x2436|1080x1920),REJECT
+# > 京东读书 去开屏
+URL-REGEX,^https?:\/\/jdread-api\.jd\.com\/jdread\/api\/channel\/module\/opens,REJECT
+URL-REGEX,^https?:\/\/jdread-api\.jd\.com\/jdread\/api\/popup,REJECT
+# > Boxjs 代理
+DOMAIN-KEYWORD,jsdelivr.net,Proxy
+# > Sub-Store 代理
+DOMAIN-KEYWORD,vercel.app,Proxy
+# > 掌阅 去广告
+URL-REGEX,^https?:\/\/ih2\.ireader\.com\/zyapi\/bookstore\/ad\/,REJECT
+URL-REGEX,^https?:\/\/ih2\.ireader\.com\/zyapi\/self\/screen\/ad,REJECT
+URL-REGEX,^https?:\/\/ih2\.ireader\.com\/zycl\/api\/ad\/,REJECT
+# > 作业帮 去广告
+URL-REGEX,^https:\/\/syh\.zybang\.com\/com\/adx\/impress$,REJECT
+# > HDOBOX 去广告
+DOMAIN-SUFFIX,applovin.com,REJECT,pre-matching
+DOMAIN-SUFFIX,applvn.com,REJECT,pre-matching
+# > 交管12123 去广告
+URL-REGEX,^https:\/\/gab\.122\.gov\.cn\/eapp\/m\/sysquery\/adver$,REJECT
+# > 小米运动 去广告 
+URL-REGEX,^https:\/\/api-mifit-cn3\.zepp\.com\/discovery\/mi\/cards\/(home_page_promotion|startpage_ad),REJECT
+# > 京东金融 去广告
+URL-REGEX,^https?:\/\/ms\.jr\.jd\.com\/gw\/generic\/aladdin\/(new)?na\/m\/getLoadingPicture,REJECT
+# > 滴滴出行 去广告
+//01 安全提示横幅
+URL-REGEX,^https:\/\/guard\.sec\.xiaojukeji\.com\/api\/guard\/psg\/v2\/getShieldStatus,REJECT
+//02 底部打车&代价推荐
+URL-REGEX,^https:\/\/conf\.diditaxi\.com\.cn\/one,REJECT
+//03 福利专区-金融服务-公交-骑车-滴滴乐园
+URL-REGEX,^https:\/\/conf\.diditaxi\.com\.cn\/nav\/widget,REJECT
+//04 主页 领任务
+URL-REGEX,^https:\/\/conf\.diditaxi\.com\.cn\/api\/(component|fusion|dynamicmodule|usercenter),REJECT
+URL-REGEX,^https:\/\/conf\.diditaxi\.com\.cn\/dynamic,REJECT
+//05 主页 非主流式悬浮挂件
+URL-REGEX,^https:\/\/res\.xiaojukeji\.com\/resapi\/activity\/mget,REJECT
+//06 商城
+URL-REGEX,^https:\/\/shop-gw\.chengxinyouxuan\.com\/(route|indexConfig|apolloConfig|getShopTuanInfos),REJECT
+//07 开屏广告
+URL-REGEX,^https:\/\/img-ys011\.didistatic\.com\/static,REJECT
+//08 骑行
+URL-REGEX,^https:\/\/pt-starimg\.didistatic\.com\/static,REJECT
+# > 云闪付 去广告
+URL-REGEX,^https:\/\/wallet\.95516\.com\/s\/wl\/icon\/long,REJECT
+# > 狮桥司机 去广告
+URL-REGEX,^https:\/\/api-daoshang\.shiqiao\.com\/cloud-common\/(startupPageNew|versionManger)\/(query$|isUpdate$),REJECT
+# > 威锋 去广告
+URL-REGEX,^https:\/\/api\.wfdata\.club\/v2\/yesfeng\/(infoCenterAd|yesList),REJECT
+# > 美团 去广告
+URL-REGEX,^https:\/\/flowplus\.meituan\.net\/v1\/mss_\w+\/linglong\/\d+\.jpg$,REJECT
+URL-REGEX,^https:\/\/s3plus\.meituan\.net\/v1\/mss_\w+\/(brandcpt-vedio|waimai-alita)\/\w+\.zip$,REJECT
+# > 中国联通 去开屏
+DOMAIN-SUFFIX,m1.ad.10010.com,REJECT,pre-matching
+# > 中国电信 去开屏
+DOMAIN,ad.21cn.com,REJECT,pre-matching
+DOMAIN,ad.k.21cn.com,REJECT,pre-matching
+DOMAIN,admarket.21cn.com,REJECT,pre-matching
+DOMAIN,adshows.21cn.com,REJECT,pre-matching
+# > 顺丰速运 去开屏
+URL-REGEX,^https?:\/\/ccsp-egmas\.sf-express\.com\/cx-app-base\/base\/app\/appVersion\/detectionUpgrade,REJECT
+URL-REGEX,^https?:\/\/ccsp-egmas\.sf-express\.com\/cx-app-base\/base\/app\/ad\/,REJECT
+URL-REGEX,^https?:\/\/shopic\.sf-express\.com\/crm\/mobile\/common\/flashscreen,REJECT
+# > 拼多多 去开屏
+URL-REGEX,^https?:\/\/api\.(pinduoduo|yangkeduo)\.com\/api\/cappuccino\/splash,REJECT
+# > 建行生活 去开屏
+URL-REGEX,^https?:\/\/yunbusiness\.ccb\.com\/clp_service\/txCtrl\?txcode=A3341A00(6|9),REJECT
+# > 平安好车主 去开屏
+URL-REGEX,^https?:\/\/iobs\.pingan\.com\.cn\/download\/icore-aops-base-dmz-prd\/(YourSystemName|icore-apps-ad),REJECT
+# > SOUL 去开屏
+IP-CIDR,47.110.187.87/32,REJECT,pre-matching,no-resolve
+IP-CIDR,47.96.15.52/32,REJECT,pre-matching,no-resolve
+IP-CIDR,116.62.220.39/32,REJECT,pre-matching,no-resolve
+DOMAIN,ssp.soulapp.cn,REJECT,pre-matching
+# > 番茄小说 去广告
+DOMAIN,dig.zjurl.cn,REJECT,extended-matching
+DOMAIN,dig.bdurl.net,REJECT,pre-matching
+AND,((DOMAIN-SUFFIX,zijieapi.com), (DOMAIN-KEYWORD,ad)),REJECT,pre-matching
+DOMAIN,is.snssdk.com,REJECT,pre-matching
+# > 58同城 去广告
+URL-REGEX,^https?:\/\/app\.58\.com\/api\/home\/(advertising|appadv)\/,REJECT
+# > 向日葵 开屏广告+首页文字+发现页
+URL-REGEX,^https?:\/\/client-api-v2\.oray\.com\/materials\/SLCC_IOS_STARTUP,REJECT
+URL-REGEX,^https?:\/\/client-api-v2\.oray\.com\/materials\/SLCC_IOS_DEVICE,REJECT
+URL-REGEX,^https?:\/\/client-api-v2\.oray\.com\/materials\/SUNLOGIN_CLIENT_IOS_PROMOTION,REJECT
+URL-REGEX,^https?:\/\/client-api-v2\.oray\.com\/materials,REJECT
+URL-REGEX,^https:\/\/client-api-v2\.oray\.com\/materials\/SLCC_IOS_HOTSTARTUP_INSERT,REJECT
+URL-REGEX,^https:\/\/client-api-v2\.oray\.com\/materials\/SLCC_IOS_REMOTE_END,REJECT
+# > 清风DJ 去开屏
+DOMAIN,open-set-api.shenshiads.com,REJECT,extended-matching,pre-matching
+# > 唯品会 去广告
+URL-REGEX,^https?:\/\/mapi\.appvipshop\.com\/vips-mobile\/rest\/(activity\/(advertisement\/get|coupon\/float_entrance\/get\?api_key)|layout\/productList\/eventData\/v|cart\/get_simple_cart),REJECT
+URL-REGEX,^https?:\/\/b\.appsimg\.com\/upload\/momin\/202[3-9]\/.+\/.+\/.+\/.+\.jpg!85\.webp,REJECT
+# > 微信公众号 文章广告
+URL-REGEX,^https:\/\/wxa\.wxs\.qq\.com\/tmpl\/[a-zA-Z]*\/base_tmpl\.html$,REJECT
+# > 阻止 STUN 协议上传
+PROTOCOL,STUN,REJECT,pre-matching
+# 腾讯视频去开屏广告
+DOMAIN,ad.tencentvideo.com,REJECT
+DOMAIN,adstats.tencentvideo.com,REJECT
+DOMAIN,info6.video.qq.com,REJECT
+DOMAIN-SUFFIX,gdtimg.com,REJECT
+DOMAIN-SUFFIX,ugdtimg.com,REJECT
+# > 联通 App 阻止切号Cookie过期
+URL-REGEX,^https?://loginhl\.10010\.com/mobileService/logout\.htm,REJECT
+
+[URL Rewrite]
+# > 阿里云 重定向积分页
+^https://download.app.aliyun.com/.* https://developer.aliyun.com/score/ 302
+
+
+[Script] 
+# > 扫描全能王 pro
+全能扫描 = type=http-response,requires-body=1,max-size=0,pattern=https:\/\/(api|api-cs)*\.intsig\.net\/purchase\/cs\/query_property\?,script-update-interval=0,script-path=https://raw.githubusercontent.com/id77/QuantumultX/master/Script/camscanner.js
+# > 微信读书 获取下架书籍
+微信读书 = type=http-request,requires-body=1,pattern=^https:\/\/i\.weread\.qq\.com\/subscription\/users\?bookId=.+,script-path=https://gist.githubusercontent.com/Sliverkiss/027bdc166e2e96d66c9f1a48e30db25a/raw/wxread.js,timeout=60
+# > AppRaven 解锁
+# 老鹰限免 = type=http-response, pattern=https://appraven.net/appraven/graphql, script-path=https://raw.githubusercontent.com/Yu9191/Rewrite/main/AppRaven.js, requires-body=true, max-size=-1, timeout=60
+# > Google 人机验证
+谷歌验证 = type=http-response,pattern=^https:\/\/www\.google\.com(?:\.[a-z]+|)\/(?:search\?(?:|.+?&)q=|$),requires-body=1,debug=0,script-path=https://raw.githubusercontent.com/NobyDa/Script/master/Surge/JS/Google_CAPTCHA.js,max-size=0,ability=http-client-policy,timeout=10
+# > 百度防跳转
+百度跳转 = type=http-response,pattern=^https:\/\/boxer\.baidu\.com\/scheme\?scheme,script-path=https://raw.githubusercontent.com/app2smile/rules/master/js/baidu-no-redirect.js
+# > Sub-Store 订阅管理
+//前端配置 = type=http-request,pattern=^https?:\/\/script\.hub\/($|edit\/|reload),script-path=https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/script-hub.beta.js,timeout=300
+//重写转换 = type=http-request,pattern=^https?:\/\/script\.hub\/file\/_start_\/.+type=(?:qx-rewrite|surge-module|loon-plugin|all-module),script-path=https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/Rewrite-Parser.beta.js,timeout=300
+//规则转换 = type=http-request,pattern=^https?:\/\/script\.hub\/file\/_start_\/.+type=rule-set,script-path=https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/rule-parser.beta.js,timeout=300
+//脚本转换 = type=http-request,pattern=^https?:\/\/script\.hub\/convert\/,script-path=https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/script-converter.beta.js,timeout=300
+# > 美图秀秀 解锁 api.xiuxiu.meitu.com, h5.xiuxiu.meitu.com
+//美图秀秀 = type=http-response,requires-body=1,max-size=0,pattern=^https?://(api|h5).xiuxiu.meitu.com/(?!(v\d/feed/|v\d/search/|v\d/channel/)),script-path=https://raw.githubusercontent.com/githubdulong/Script/master/Mtxx.js
+
+[MITM]
+hostname = %APPEND% -*.amemv.com, -*.snssdk.com, wqs.jd.com, jdread-api.jd.com, ap*.intsig.net, *.lagoapps.com, api.meiyan.com, raw.githubusercontent.com, btrace.qq.com, syh.zybang.com, security.wechat.com, m.jd.com, perf.m.jd.com, gab.122.gov.cn, api-mifit-cn3.zepp.com, as.xiaojukeji.com, pt-starimg.didistatic.com, security.xiaojukeji.com, guard.sec.xiaojukeji.com, conf.diditaxi.com.cn, api.udache.com, res.xiaojukeji.com, shop-gw.chengxinyouxuan.com, img-ys011.didistatic.com, wallet.95516.com, api-daoshang.shiqiao.com, api.wfdata.club, sub.store, flowplus.meituan.net, *.sf-express.com, api.pinduoduo.com, s3plus.meituan.net, www.bing.com, script.hub, *.script.hub, client-api-v2.oray.com, yunbusiness.ccb.com, iobs.pingan.com.cn, i.weread.qq.com, developer.aliyun.com, www.google.com*, adapi.izuiyou.com, api-shoulei-ssl.xunlei.com, ulp.michelin.com.cn, api.fenxianglife.com, download.app.aliyun.com, app.58.com, wxpusher.zjiecode.com, ossgw.alicdn.com, wxa.wxs.qq.com, api.rcuts.com, m.360buyimg.com, boxer.baidu.com, mapi.appvipshop.com, b.appsimg.com, apapia-sqk.manmanbuy.com, appraven.net, 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

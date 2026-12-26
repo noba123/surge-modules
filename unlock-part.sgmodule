@@ -1,0 +1,16 @@
+#!name=部分解锁
+#!desc=B612+mix 【来源：本地模块（iCloud/本地文件）｜原名：部分解锁｜本地改动：本地模块（iCloud/本地文件），仅改名存档】
+#!system=ios
+
+[Script]
+# b612解锁会员权限 user-kaji-api.b612kaji.com
+咔叽解锁 = type=http-response,pattern=^https:\/\/user-kaji-api\.b612kaji\.com\/v1\/purchase\/subscription\/subscriber\/status,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/bj.js,script-update-interval=0
+# Lightroom彭于晏解锁 主机名：photos.adobe.io
+摄影订阅 = type=http-response,pattern=^https:\/\/photos\.adobe\.io\/v2\/accounts*,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/lightroom.js
+
+
+# > MIX 解锁 主机名：bmall.camera360.com, 
+MIX解锁 = requires-body=1,script-path=https://raw.githubusercontent.com/githubdulong/Script/master/mix.js,type=http-response,pattern= ^https:\/\/bmall\.camera360\.com\/api\/mix\/recovery$
+
+[MITM]
+hostname = %APPEND% user-kaji-api.b612kaji.com, photos.adobe.io, *.aoscdn.com, api.hujuvod.com,api.qwapp.top, 

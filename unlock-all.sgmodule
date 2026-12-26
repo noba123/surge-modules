@@ -1,0 +1,18 @@
+#!name=通用解锁
+#!desc=Revenuecat Goodnotes buy.itunes Unlock 【来源：本地模块（iCloud/本地文件）｜原名：通用解锁｜本地改动：本地模块（iCloud/本地文件），仅改名存档】
+
+[Header Rewrite]
+^https:\/\/(api\.revenuecat|isi\.csan\.goodnotes|api\.rc-backup)\.com\/.+ header-del if-modified-since
+^https:\/\/(api\.revenuecat|isi\.csan\.goodnotes|api\.rc-backup)\.com\/.+ header-del if-none-match
+^https:\/\/(api\.revenuecat|isi\.csan\.goodnotes|api\.rc-backup)\.com\/.+ header-del X-RevenueCat-ETag
+^https:\/\/(api\.revenuecat|isi\.csan\.goodnotes|api\.rc-backup)\.com\/.+ header-del x-revenuecat-etag
+
+[URL Rewrite]
+^https:\/\/(?:(?:api\.revenuecat\.com|isi\.csan\.goodnotes\.com)\/.+\/(?:receipts$|subscribers\/[^/]+$|offers$)|api\.rc-backup\.com\/.+\/(?:receipts$|subscribers\/[^/]+$)) https://api.langkhach89.workers.dev header
+
+[Script]
+通用解锁 = type=http-response,pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt,requires-body=1,max-size=0,binary-body-mode=0,script-path=buy.js
+
+[MITM]
+hostname = %APPEND% api.revenuecat.com, isi.csan.goodnotes.com, buy.itunes.apple.com, api.rc-backup.com
+

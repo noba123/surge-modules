@@ -1,0 +1,9 @@
+#!name=微读净化
+#!desc=微信读书解锁下架书籍 【来源：https://paste.srlihg.cc/~wxread｜原名：微信读书｜本地改动：仅改名，规则/脚本/MITM 原样保留】
+
+[Script]
+微信读书获取书籍 = type=http-request, pattern=^https:\/\/i\.weread\.qq\.com\/subscription\/users\?(?:[^#?&]+&)*bookId=.+, script-path=https://paste.srlihg.cc/~wxread, requires-body=true, timeout=60
+
+[MITM]
+hostname = %APPEND% i.weread.qq.com
+

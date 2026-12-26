@@ -1,0 +1,10 @@
+#!name=大师净化
+#!desc=去弹窗净化 【来源：作者：@ddgksf2013（模块名标注，无主页）｜原名：大师兄影视去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
+#!category=ddgksf2013
+
+[Body Rewrite]
+http-response-jq ^http:\/\/app\.dsx\.ac\/ndsx\.php\/v\d\/logs 'del(.data.banners) | if .data.is_top then .data = [] else . end'
+
+[MITM]
+hostname = %APPEND% app.dsx.ac
+

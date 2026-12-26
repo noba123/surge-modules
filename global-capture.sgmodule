@@ -1,0 +1,7 @@
+#!name=全局抓包
+#!desc=Perform MitM on all hostnames with port 443, except those to Apple and other common sites which can't be inspected. 【来源：本地模块（iCloud/本地文件）｜原名：全局抓包｜本地改动：本地模块（iCloud/本地文件），仅改名存档】
+
+[MITM]
+hostname = -*.apple.com, -*.icloud.com.cn,-*.icloud.com, -*.mzstatic.com, -*.crashlytics.com, -*.facebook.com, -*.instagram.com, -ap-*.spotify.com, -<ip-address>, *
+
+//这个模块平时不要打开！

@@ -1,0 +1,20 @@
+#!name=影库网页
+#!desc=[暂失效]去广告，自由看瑟瑟 【来源：作者：ddgksf2013｜原名：JavDB网页功能增强@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
+#!author=ddgksf2013
+#!category=ddgksf2013
+#!tgchannel=https://t.me/ddgksf2021
+#!moduleUrl=https://ddgksf2013.top/module/JavDB.WebEnhance.sgmodule
+#!howtouse=小火箭、Surge用户直接添加模块，QuantumultX用户添加重写时打开解析器
+
+[Rule]
+DOMAIN-SUFFIX,mc.yandex.ru,REJECT
+DOMAIN-SUFFIX,static.cloudflareinsights.com,REJECT
+
+[Script]
+JavDB = type=http-response, pattern=^https?:\/\/javdb\.com\/(?!(.*(api|login|cdn-cgi|verify|auth|captch|(\.(js|css|jpg|jpeg|png|webp|gif|zip|woff|woff2|m3u8|mp4|mov|m4v|avi|mkv|flv|rmvb|wmv|rm|asf|asx|mp3|json|ico|otf|ttf))))), script-path=https://ddgksf2013.top/scripts/javdb.ads.js, requires-body=true, engine=webview, max-size=-1
+
+MissAv = type=http-response, pattern=^https?:\/\/missav\.(ws|live|com|ai)\/(?!(.*(api|login|cdn-cgi|verify|auth|captch|(\.(js|css|jpg|jpeg|png|webp|gif|zip|woff|woff2|m3u8|mp4|mov|m4v|avi|mkv|flv|rmvb|wmv|rm|asf|asx|mp3|json|ico|otf|ttf))))), script-path=https://ddgksf2013.top/scripts/missav.ads.js, requires-body=true, engine=webview, max-size=-1
+
+[MITM]
+hostname = %APPEND% missav.live, missav.ws, missav.ai, missav.com
+

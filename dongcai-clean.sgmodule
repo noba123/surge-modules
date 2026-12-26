@@ -1,0 +1,13 @@
+#!name=东财净化
+#!desc=去除开屏广告及活动背景图，需清除缓存后生效 【来源：https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub｜原名：东方财富｜本地改动：仅改名，规则/脚本/MITM 原样保留】
+#!date=2024-11-18 21:37
+
+[Map Local]
+^https:\/\/swdlcdn\.eastmoney\.com\/app\/adimg\/ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+
+[Script]
+body_rewrite_4 = type=http-response, pattern=^https:\/\/emdcadvertise(?:pj)?\.eastmoney\.com\/infoService\/v2, script-path=https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/scripts/body-rewrite.js, requires-body=true, max-size=-1, timeout=30, argument=%5B%5B%22json-replace%22%2C%5B%5B%22data.adpositionidlist%22%2C%5B%5D%5D%5D%5D%5D
+
+[MITM]
+hostname = %APPEND% emdcadvertise.eastmoney.com, emdcadvertisepj.eastmoney.com, swdlcdn.eastmoney.com
+

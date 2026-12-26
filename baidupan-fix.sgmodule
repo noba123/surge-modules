@@ -1,0 +1,39 @@
+#!name=网盘修复
+#!desc=去开屏、弹窗与首页营销卡；不碰我的页、签到任务与会员卡（基于 yisaings 百度网盘精简，mine 固定关闭） 【来源：https://raw.githubusercontent.com/yisaings/surge｜原名：百度网盘精简·修复版｜本地改动：本地修复：基于 yisaings 百度网盘精简，mine 固定关闭（不碰我的页/签到/会员卡），仅改名+保留修复】
+#!category=Wang
+[Script]
+百度网盘开屏配置 = type=http-response, pattern=^https://pan\.baidu\.com/api/getsyscfg, requires-body=true, script-path=https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan-ad.js?v=3, argument=splash=true&popup=true&home=true&mine=false, max-size=-1
+百度网盘活动弹窗 = type=http-response, pattern=^https://pan\.baidu\.com/act/api/activityentry, requires-body=true, script-path=https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan-ad.js?v=3, argument=splash=true&popup=true&home=true&mine=false
+百度网盘公告引导 = type=http-response, pattern=^https://pan\.baidu\.com/api/notice/list, requires-body=true, script-path=https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan-ad.js?v=3, argument=splash=true&popup=true&home=true&mine=false
+百度网盘金刚区 = type=http-response, pattern=^https://pan\.baidu\.com/feed/kingkongdistrict, requires-body=true, script-path=https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan-ad.js?v=3, argument=splash=true&popup=true&home=true&mine=false
+百度网盘广告配置 = type=http-response, pattern=^https://pan\.baidu\.com/(rest/2\.0/pcs/adv|buy/ad/conf), requires-body=true, script-path=https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan-ad.js?v=3, argument=splash=true&popup=true&home=true&mine=false
+[URL Rewrite]
+^https://update\.pan\.baidu\.com/statistics _ reject
+^https://diskapi\.baidu\.com/rest/2\.0/netdisk/log _ reject
+^https://pan\.baidu\.com/api/operate/trace/set _ reject
+^https://cpc-service-square\.58iclick\.com/ _ reject
+^https://cpc-service-square\.yunxish\.com/ _ reject
+^https://cpc-service-square\.iggrowth\.cn/ _ reject
+^https://bz-ipdx\.baidu\.com/ _ reject
+^https://logrcv\.yunxish\.com/ _ reject
+^https://usr-api\.yunxish\.com/ _ reject
+^https://service\.yunxish\.com/ _ reject
+^https://tracelog-debug\.yunxish\.com/ _ reject
+^https://sessions\.bugsnag\.com/ _ reject
+^https://mssdk\.volces\.com/ri/report_otob _ reject
+^https://tdid\.m\.qq\.com/event/report _ reject
+^https://api-nxs-v4\.mentamob\.com/ _ reject
+^https://mobads.*\.baidu\.com/ _ reject
+^https://afdconf\.baidu\.com/ _ reject
+^https://afd\.baidu\.com/ _ reject
+^https://als\.baidu\.com/ _ reject
+^https://bgg\.baidu\.com/ _ reject
+^https://pan\.baidu\.com/rest/2\.0/membership/advertise/dsp _ reject
+^https://pan\.baidu\.com/api/resource/prefetch _ reject
+^https://.*\.advlion\.com/ _ reject
+^https://.*\.appsflyersdk\.com/ _ reject
+^https://.*\.ubixioe\.com/ _ reject
+^https://.*\.adn-plus\.com\.cn/ _ reject
+^https://.*\.antpcdn\.com/ _ reject
+[MITM]
+hostname = %APPEND% pan.baidu.com, afdconf.baidu.com, afd.baidu.com, als.baidu.com, bgg.baidu.com, mobads.baidu.com, update.pan.baidu.com, diskapi.baidu.com, cpc-service-square.58iclick.com, cpc-service-square.yunxish.com, cpc-service-square.iggrowth.cn, bz-ipdx.baidu.com, logrcv.yunxish.com, usr-api.yunxish.com, service.yunxish.com, tracelog-debug.yunxish.com, sessions.bugsnag.com, mssdk.volces.com, tdid.m.qq.com

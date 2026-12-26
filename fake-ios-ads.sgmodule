@@ -1,0 +1,12 @@
+#!name=假广拦截
+#!desc=FakeiOSAds 【来源：未知（模块头无作者/主页，脚本无远程地址）｜原名：FakeiOSAds｜本地改动：来源未知，仅改名存档，原名见 desc】
+
+[Body Rewrite]
+http-response-jq ^http:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,4}(:\d+)?\/api\/v\d\/config\/getConfigList\.do '.data |= map(select(.keyName | test("config\\.(ad|search|recommend)") | not))'
+
+[Map Local]
+^http:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,4}(:\d+)?\/.*?\/v\d\/(version|notice\?|top_notice\?|advert\?(?:[^#?&]+&)*position=[^2]+) data-type=text data=" " status-code=200
+
+[MITM]
+hostname = %APPEND% app.dsx.ac
+

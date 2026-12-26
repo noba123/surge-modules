@@ -1,0 +1,9 @@
+#!name=去重二剪
+#!去重二剪
+#!desc=去重二剪 【来源：本地模块（iCloud/本地文件）｜原名：去重二剪｜本地改动：本地模块（iCloud/本地文件），仅改名存档】
+
+[MITM]
+hostname = %APPEND% apis.ddfans.com
+
+[Script]
+去重二剪 = type=http-request,pattern=^https:\/\/apis\.ddfans\.com\/bian\/public\/index\.php\/water\/(api|user)\/(onGetUser|onCheckPay|onGetXcxConfig|onGetHandle|onVideoHandle|onGetHistroy|onDelHistroy),requires-body=1,max-size=0,script-path= https://paste.srlihg.cc/~qcej

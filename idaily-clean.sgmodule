@@ -1,0 +1,21 @@
+#!name=日更净化
+#!desc=i系列应用净化处理 【来源：作者：@ddgksf2013（模块名标注，无主页）｜原名：iDaily去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
+#!category=ddgksf2013
+
+[Body Rewrite]
+http-response-jq ^https?:\/\/app-cdn\.2q10\.com\/app\/\w+\/honored 'del(.apps,.grids,.banner_popups,.badge,.banner)'
+
+[Map Local]
+^https?:\/\/idaily-cdn\.idailycdn\.com\/api\/(intro) data-type=text data=" " status-code=200
+
+^https?:\/\/icity-pres\.2q10\.com\/api\/v\d\/idly\/common\/launching data-type=text data=" " status-code=200
+
+^https?:\/\/idaily-cdn\.idailycdn\.com\/app\/idaily_portable\/honored data-type=text data=" " status-code=200
+
+^https?:\/\/app-cdn\.2q10\.com\/app\/idays\/popups data-type=text data=" " status-code=200
+
+^https?:\/\/idays-cdn\.2q10\.com\/app\/idays\/app_ad data-type=text data=" " status-code=200
+
+[MITM]
+hostname = %APPEND% app-cdn.2q10.com, idaily-cdn.idailycdn.com, icity-pres.2q10.com, idays-cdn.2q10.com
+

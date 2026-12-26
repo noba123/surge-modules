@@ -1,0 +1,26 @@
+#!name=墨迹净化
+#!desc=应用净化 【来源：作者：@ddgksf2013（模块名标注，无主页）｜原名：墨迹天气去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
+#!category=ddgksf2013
+
+[Rule]
+DOMAIN-SUFFIX,adlaunch.moji.com,REJECT
+
+[Body Rewrite]
+http-response-jq ^https?:\/\/.*api\.moji\.com\/json\/entrance\/list '.entrance_region_res_list |= map(select(.region_name | IN("工具区", "我页面灯泡", "banner区") | not))'
+
+[Map Local]
+^https?:\/\/.*api\.moji\.com\/flycard\/flyCard data-type=text data=" " status-code=200
+
+^https?:\/\/.*api\.moji\.com\/shortvideo data-type=text data=" " status-code=200
+
+^https?:\/\/.*api\.moji\.com\/json\/advertising_goods data-type=text data=" " status-code=200
+
+^https?:\/\/.*api\.moji\.com\/forum data-type=text data=" " status-code=200
+
+^https?:\/\/.*api\.moji\.com\/user\/dynamic_v\d\/json\/someone_interest data-type=text data=" " status-code=200
+
+^https:\/\/tnc.*zijieapi\.com\/get_domains data-type=text data=" " status-code=200
+
+[MITM]
+hostname = %APPEND% *.api.moji.com, tnc*-*.zijieapi.com
+
