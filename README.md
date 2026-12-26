@@ -66,7 +66,7 @@ Wang 自用模块仓库：全部模块统一四字命名托管于此，Surge 装
 | 爱奇净化 | 爱奇艺去广告 | 禁用 | https://hub.kelee.one | [iqiyi-clean.sgmodule](iqiyi-clean.sgmodule) |
 | 微阅净化 | 微信阅读去广告@Maasea | 禁用 | https://raw.githubusercontent.com/Maasea/sgmodule | [weread-maasea.sgmodule](weread-maasea.sgmodule) |
 | 有道净化 | 有道翻译官去广告 | 禁用 | https://hub.kelee.one | [youdao-clean.sgmodule](youdao-clean.sgmodule) |
-| 日更净化 | iDaily去广告@ddgksf2013 | 启用 | 作者：@ddgksf2013（模块名标注，无主页） | [idaily-clean.sgmodule](idaily-clean.sgmodule) |
+| 每日资讯 | iDaily去广告@ddgksf2013 | 启用 | 作者：@ddgksf2013（模块名标注，无主页） | [idaily-clean.sgmodule](idaily-clean.sgmodule) |
 | 车来净化 | 车来了去广告 | 禁用 | https://github.com/CaoXiaoMann/XiaoMan | [chelaile-clean2.sgmodule](chelaile-clean2.sgmodule) |
 | 飞行中继 | TestFlight Relay | 启用 | https://raw.githubusercontent.com/ScriptingApp/Community-Scripts | [testflight-relay.sgmodule](testflight-relay.sgmodule) |
 | 油管音乐 | Youtube (Music) Enhance | 禁用 | https://raw.githubusercontent.com/Maasea/sgmodule | [youtube-music-clean.sgmodule](youtube-music-clean.sgmodule) |
