@@ -115,7 +115,7 @@ Wang 自用模块仓库：全部模块统一四字命名托管于此，Surge 装
 | 油管净化 | YouTube去广告隐藏Shorts版@Aioneas | 启用 | https://github.com/Aioneas/Surge | [youtube-clean.sgmodule](youtube-clean.sgmodule) |
 | 萤石净化 | 萤石云视频去广告 | 启用 | https://hub.kelee.one | [ezviz-clean.sgmodule](ezviz-clean.sgmodule) |
 | 黄豆解锁 | 黄豆短剧 解锁（v3） | 启用 | https://github.com/7452323/QuantumultX | [huangdou-unlock.sgmodule](huangdou-unlock.sgmodule) |
-| 短片清理 | YouTube Shorts Cleanup (iOS app) | 启用 | https://raw.githubusercontent.com/cyberenchanter/surge-scripts | [youtube-shorts-clean.sgmodule](youtube-shorts-clean.sgmodule) |
+| 油管短片 | YouTube Shorts Cleanup (iOS app) | 启用 | https://raw.githubusercontent.com/cyberenchanter/surge-scripts | [youtube-shorts-clean.sgmodule](youtube-shorts-clean.sgmodule) |
 | 墨鱼开屏 | 墨鱼去开屏2.0去广告@ddgksf2013 | 启用 | https://raw.githubusercontent.com/ddgksf2013/Scripts | [moyu-splash.sgmodule](moyu-splash.sgmodule) |
 | 影站解锁 | JVID大陆版 + XVIDEOS免费版 | 启用 | https://raw.githubusercontent.com/chmg2025/js | [jvid-unlock.sgmodule](jvid-unlock.sgmodule) |
 | 快捷搜索 | 快捷搜索 | 禁用 | https://github.com/search?q=$1 | [quick-search.sgmodule](quick-search.sgmodule) |

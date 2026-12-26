@@ -1,4 +1,4 @@
-#!name=短片清理
+#!name=油管短片
 #!desc=Intended for the YouTube iOS app only; the desktop web version is a separate module. Removes the Shorts shelf from the home feed and search results. The app asks InnerTube for protobuf rather than JSON, so the filter edits the wire format directly: it locates the section list, drops the sections that are Shorts, and copies every other byte through unchanged. The watch page is not filtered. 【来源：https://raw.githubusercontent.com/cyberenchanter/surge-scripts｜原名：YouTube Shorts Cleanup (iOS app)｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 
 [Header Rewrite]
