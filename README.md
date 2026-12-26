@@ -74,7 +74,7 @@ Wang 自用模块仓库：全部模块统一四字命名托管于此，Surge 装
 | 哔哩增强 | 🪐 Biliverse: ⚙️ Enhanced | 启用 | https://biliverse.github.io/guide/enhanced | [bili-enhanced.sgmodule](bili-enhanced.sgmodule) |
 | 腾讯旧版 | 腾讯视频净化 | 禁用 | 作者：TG@ZenMoFiShi | [tencent-old.sgmodule](tencent-old.sgmodule) |
 | 优酷去广 | 优酷视频去广告 | 禁用 | https://hub.kelee.one | [youku-clean2.sgmodule](youku-clean2.sgmodule) |
-| 假广拦截 | FakeiOSAds | 启用 | 未知（模块头无作者/主页，脚本无远程地址） | [fake-ios-ads.sgmodule](fake-ios-ads.sgmodule) |
+| 墨鱼拦截 | FakeiOSAds | 启用 | 未知（模块头无作者/主页，脚本无远程地址） | [fake-ios-ads.sgmodule](fake-ios-ads.sgmodule) |
 | 雪球净化 | 雪球去广告@ddgksf2013 | 启用 | 作者：@ddgksf2013（模块名标注，无主页） | [xueqiu-clean.sgmodule](xueqiu-clean.sgmodule) |
 | 抖音国际 | 抖音国际 | 禁用 | https://raw.githubusercontent.com/Tartarus2014/Script | [douyin-intl.sgmodule](douyin-intl.sgmodule) |
 | 喜马净化 | 喜马拉雅去广告@ddgksf2013 | 启用 | https://raw.githubusercontent.com/ddgksf2013/Scripts | [ximalaya-clean.sgmodule](ximalaya-clean.sgmodule) |
