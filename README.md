@@ -1,14 +1,20 @@
 # Surge Modules
 
-Wang 自用 Surge 模块仓库：全部模块统一四字命名、四分类托管于此，Surge 装 CDN 链接自动更新。
+![Modules](https://img.shields.io/badge/modules-126-blue) ![Enabled](https://img.shields.io/badge/enabled-64-green) ![Surge](https://img.shields.io/badge/Surge-iOS-2563eb)
 
-> 适用 Surge iOS。涉及 HTTPS 解密的模块需启用 MITM 并信任 Surge 证书。每个模块 desc 内注明原作者/来源与本地改动，派生自他人模块的均注明出处，不冒充原创；来源未知的如实标注未知。上游更新每日检查合并，保留本地改动与来源标注。
+## ✨ 项目简介
 
-## 安装
+Wang 自用 Surge 模块仓库：全部模块统一**四字命名**、**四分类**（Purifying / Unlocking / Enhancing / Utilities Modules）托管于此，尽量保持可用、好读、方便查找。Surge 装 CDN 链接自动更新。
 
-复制表格中的安装链接，在 Surge → 模块 → + → 从 URL 安装。链接为 jsDelivr CDN 镜像（与仓库内容一致）；raw GitHub 偶发 503 时用 CDN。
+> 涉及 HTTPS 解密的模块需启用 MITM 并信任 Surge 证书。每个模块 desc 内注明原作者/来源与本地改动，派生自他人模块的均注明出处，不冒充原创；来源未知的如实标注未知。上游更新每日检查合并，保留本地改动与来源标注。
 
-## 排序
+## 📦 使用方式
+
+1. 在下方表格复制需要的安装链接（jsDelivr CDN 镜像，与仓库内容一致；raw GitHub 偶发 503 时用 CDN）。
+2. Surge → 模块 → + → 从 URL 安装，启用即可。
+3. 按「排序」一节的队列调整顺序；更新前先备份自己的配置。
+
+## 🔀 排序
 
 模块按排序页从上到下依次应用，**最底部优先级最高**（后覆盖前）。启用 64 个的队列：
 
@@ -180,6 +186,10 @@ Wang 自用 Surge 模块仓库：全部模块统一四字命名、四分类托�
 | 运动解锁 | `AppRaven.js`（404，备用未启用） |
 
 另有 kelee.one 两个脚本返回 403（防盗链，Surge 内可能正常）；个别 raw 脚本偶发 503 为上游限流，稍后重试更新即可。
+
+## 🙏 致谢
+
+感谢所有原作者与开源项目（排名不分先后）：ddgksf2013（墨鱼）、yisaings、Biliverse、githubdulong（MuTu）、fmz200、RuCu6、Aioneas、kelee 等。各模块具体来源见表格与模块 desc。
 
 ## 说明
 
