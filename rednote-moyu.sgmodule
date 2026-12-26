@@ -1,6 +1,6 @@
 #!name=红书净化
 #!desc=去广告去水印 【来源：https://ddgksf2013.top/scripts/redbook.ads.js｜原名：小红书去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=Utilities Modules
+#!category=Purifying Modules
 
 [Map Local]
 ^https?:\/\/[a-z]+\.xiaohongshu\.com\/api\/sns\/v\d+\/search\/notes\/recommend_info\? data-type=text data=" " status-code=200
