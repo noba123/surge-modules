@@ -1,4 +1,5 @@
 #!name=快捷搜索
+#!category=Enhancing Modules
 #!desc=命令+空格+关键词=快速指定搜索引擎搜索 【来源：https://github.com/search?q=$1｜原名：快捷搜索｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 
 # 使用说明：在Safari内输入"命令 + 空格 + 关键词"来快速指定搜索引擎

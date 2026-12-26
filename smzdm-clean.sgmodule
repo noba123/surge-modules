@@ -1,6 +1,6 @@
 #!name=值买净化
 #!desc=应用净化 【来源：https://raw.githubusercontent.com/ddgksf2013/Scripts｜原名：什么值得买去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Purifying Modules
 
 [Map Local]
 ^https?:\/\/haojia\.m\.smzdm\.com\/detail_modul\/other_modul data-type=text data=" " status-code=200

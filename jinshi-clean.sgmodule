@@ -1,6 +1,6 @@
 #!name=金十净化
 #!desc=去开屏净化 【来源：作者：@ddgksf2013（模块名标注，无主页）｜原名：金十数据去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Purifying Modules
 
 [Body Rewrite]
 http-response-jq ^https?:\/\/search-open-api\.jin10\.com\/search\/getHotWords '.data.list=[]'

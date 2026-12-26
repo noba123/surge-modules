@@ -1,6 +1,6 @@
 #!name=搜索增强
 #!desc=翻译·社区·购物·换区·视频·引擎 【来源：https://github.com/search?q=$1｜原名：Safari超级搜索功能增强@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Enhancing Modules
 
 [URL Rewrite]
 ^https:\/\/duckduckgo.com\/\?(?:[^#?&]+&)*q=yd\+([^&]+).+ http://dict.youdao.com/search?q=$1 302

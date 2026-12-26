@@ -1,4 +1,5 @@
 #!name=黄豆解锁
+#!category=Unlocking Modules
 #!desc=客户端解锁：会员身份 + 无限金币 + 全剧集解锁 + 去广告。付费集正片受服务端硬闸门限制，回退为试看片（可用 argument 关闭）。 【来源：https://github.com/7452323/QuantumultX｜原名：黄豆短剧 解锁（v3）｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 #!system=ios
 #!author=7452323

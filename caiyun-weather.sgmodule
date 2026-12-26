@@ -1,4 +1,5 @@
 #!name=彩云天气
+#!category=Utilities Modules
 #!desc=彩云天气去广告及解锁vip,≤7.20.2版本@灰灰 【来源：https://raw.githubusercontent.com/wf021325/qx｜原名：彩云天气｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 
 [Rule]

@@ -1,6 +1,6 @@
 #!name=百度网盘精简·修复版
 #!desc=去开屏、弹窗与首页营销卡；不碰我的页、签到任务与会员卡（基于 yisaings 百度网盘精简，mine 固定关闭）
-#!category=Wang
+#!category=Purifying Modules
 [Script]
 百度网盘开屏配置 = type=http-response, pattern=^https://pan\.baidu\.com/api/getsyscfg, requires-body=true, script-path=https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan-ad.js?v=3, argument=splash=true&popup=true&home=true&mine=false, max-size=-1
 百度网盘活动弹窗 = type=http-response, pattern=^https://pan\.baidu\.com/act/api/activityentry, requires-body=true, script-path=https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan-ad.js?v=3, argument=splash=true&popup=true&home=true&mine=false

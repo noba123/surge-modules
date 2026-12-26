@@ -1,4 +1,5 @@
 #!name=东财净化
+#!category=Purifying Modules
 #!desc=去除开屏广告及活动背景图，需清除缓存后生效 【来源：https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub｜原名：东方财富｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 #!date=2024-11-18 21:37
 

@@ -1,6 +1,6 @@
 #!name=知乎净化
 #!desc=应用全面净化 【来源：https://ddgksf2013.top/scripts/zhihu.ads.js｜原名：知乎去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Purifying Modules
 
 [URL Rewrite]
 ^https?:\/\/.*zhihu\.com\/ad-style-service\/request - reject

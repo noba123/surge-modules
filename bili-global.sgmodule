@@ -1,4 +1,5 @@
 #!name=哔哩全球
+#!category=Enhancing Modules
 #!desc=哔哩哔哩：全球模式\n中国站自动线路及全区搜索 【来源：https://biliverse.github.io/guide/global｜原名：📺 BiliBili: 🌐 Global｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 #!openUrl = http://boxjs.com/#/app/BiliBili.Global
 #!author = VirgilClyne[https://github.com/VirgilClyne]

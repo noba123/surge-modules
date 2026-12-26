@@ -1,4 +1,5 @@
 #!name=哔哩重定
+#!category=Enhancing Modules
 #!desc=哔哩哔哩：重定向\n中国站CDN自定义 【来源：https://biliverse.github.io/guide/redirect｜原名：📺 BiliBili: 🔀 Redirect｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 #!openUrl = http://boxjs.com/#/app/BiliBili.Redirect
 #!author = VirgilClyne[https://github.com/VirgilClyne]

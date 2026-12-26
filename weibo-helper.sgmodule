@@ -1,6 +1,6 @@
 #!name=微博助手
 #!desc=全面自定义 【来源：https://ddgksf2013.top/scripts/weibo_json.js｜原名：微博助手功能增强@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Enhancing Modules
 
 [Script]
 weibo_json = type=http-request, pattern=^https://api\.weibo\.cn/__qx_weibo_settings__/(?:api/config)?(?=[?#]|$), script-path=https://ddgksf2013.top/scripts/weibo_json.js, timeout=60

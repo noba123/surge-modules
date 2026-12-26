@@ -1,6 +1,6 @@
 #!name=微博净化
 #!desc=微博及轻享版净化 【来源：https://raw.githubusercontent.com/ddgksf2013/Scripts｜原名：微博去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Purifying Modules
 
 [Rule]
 DOMAIN,sdkapp.uve.weibo.com,DIRECT

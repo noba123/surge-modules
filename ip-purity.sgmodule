@@ -1,6 +1,6 @@
 #!name=纯净检测
 #!desc=多源节点 IP 纯净度检测（IPPure + IPLogs + ip-api），请先在参数内选择策略组。 【来源：https://raw.githubusercontent.com/Likhixang/Egerny｜原名：IP 纯净度检测｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=网络检测
+#!category=Enhancing Modules
 #!arguments=Proxy:DIRECT,MarkIP:false
 #!arguments-desc=Proxy: 选择策略组,默认DIRECT | MarkIP: IP 打码(true/false),默认 false
 

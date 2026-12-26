@@ -1,6 +1,6 @@
 #!name=草稿解锁
 #!desc=解锁drafts会员 【来源：https://ddgksf2013.top/scripts/drafts.vip.js｜原名：drafts会员解锁@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Unlocking Modules
 
 [Script]
 drafts.vip = type=http-response, pattern=^https?:\/\/backend\.getdrafts\.com\/api\/v\d\/verification, script-path=https://ddgksf2013.top/scripts/drafts.vip.js, requires-body=true, max-size=-1, timeout=60

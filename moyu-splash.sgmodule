@@ -1,6 +1,6 @@
 #!name=墨鱼开屏
 #!desc=已抓包400余应用去开屏 【来源：https://raw.githubusercontent.com/ddgksf2013/Scripts｜原名：墨鱼去开屏2.0去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Purifying Modules
 
 [Rule]
 DOMAIN,ad.12306.cn,DIRECT

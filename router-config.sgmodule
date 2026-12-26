@@ -1,5 +1,6 @@
 
 #!name=路由配置
+#!category=Utilities Modules
 #!desc=After enabling the module, you may access the router configutation webpage by accessing http://router.com in your browser. The URL will always redirect to the gateway address in the current network. 【来源：Surge 内置｜原名：router.com｜本地改动：Surge 内置模块，仅改名存档】
 
 [General]

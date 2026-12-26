@@ -1,4 +1,5 @@
 #!name=应用安装
+#!category=Utilities Modules
 #!desc=App Store 低版本应用安装、已购下架应用安装 【来源：https://raw.githubusercontent.com/githubdulong/Script｜原名：应用安装｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 
 [Script]

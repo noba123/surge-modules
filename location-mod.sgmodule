@@ -1,4 +1,5 @@
 #!name=定位修改
+#!category=Utilities Modules
 #!desc=Block Apple Wi-Fi/Cell location verification domains (gs-loc) to stabilize long-distance virtual GPS without breaking Apple Maps. 【来源：本地模块（iCloud/本地文件）｜原名：定位修改｜本地改动：本地模块（iCloud/本地文件），仅改名存档】
 
 [Rule]

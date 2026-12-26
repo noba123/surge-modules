@@ -1,6 +1,6 @@
 #!name=推特助手
 #!desc=浏览器网页净化 【来源：https://ddgksf2013.top/scripts/twitterweb.ads.js｜原名：推特助手功能增强@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Enhancing Modules
 
 [Script]
 twitterweb.ads = type=http-response, pattern=^https:\/\/(?:(?:api\.)?(?:x|twitter)\.com)\/(?:i\/api\/)?graphql\/[^/?#]+\/(?:HomeTimeline|HomeLatestTimeline|HomeLatestTimelineQuery|TweetDetail|TweetQuotes|UserTweets|UserTweetsAndReplies|UserMedia|UserHighlightsTweets|SearchTimeline|ListLatestTweetsTimeline|CommunityTweetsTimeline|ExplorePage|Bookmarks|BookmarkFolderTimeline|BookmarkSearchTimeline|NotificationsTimeline|NotificationsAll|NotificationsMentions)(\?[^#]*)?$, script-path=https://ddgksf2013.top/scripts/twitterweb.ads.js, requires-body=true, max-size=-1, timeout=60

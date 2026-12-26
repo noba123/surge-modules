@@ -1,7 +1,7 @@
 #!name=车来净化
 #!desc=车来了 7.6.7 去广告；不拦截公交业务接口 【来源：https://github.com/CaoXiaoMann/XiaoMan｜原名：车来了去广告｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 #!author=CaoXiaoMann
-#!category=广告拦截
+#!category=Purifying Modules
 #!homepage=https://github.com/CaoXiaoMann/XiaoMan
 #!raw-url=https://raw.githubusercontent.com/CaoXiaoMann/XiaoMan/main/Scripts/CheLaiLe/CheLaiLe.sgmodule
 #!last-updated=2026-10-20

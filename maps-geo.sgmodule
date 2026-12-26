@@ -2,7 +2,7 @@
 #!desc=自定义 Maps app\n添加国际版功能\n自定义服务版本 【来源：https://NSRingo.github.io/guide/GeoServices/maps｜原名：薯条地图｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 #!author=VirgilClyne[https://github.com/VirgilClyne]
 #!icon=https://developer.apple.com/assets/elements/icons/maps/maps-128x128.png
-#!category= iRingo
+#!category=Utilities Modules
 #!openUrl=http://boxjs.com/#/app/iRingo.Maps
 #!homepage=https://NSRingo.github.io/guide/GeoServices/maps
 #!date=2026-04-04 20:55:24

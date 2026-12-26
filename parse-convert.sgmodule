@@ -1,6 +1,6 @@
 #!name=解析转换
 #!desc=快速添加通用链接为Surge格式,依赖Script.hub 【来源：未知（模块头无作者/主页，脚本无远程地址）｜原名：解析转换｜本地改动：来源未知，仅改名存档，原名见 desc】
-#!category=Third Party Module
+#!category=Enhancing Modules
 #!arguments=SURGE_SUFFIX:Surge,STASH_SUFFIX:Stash,LOON_SUFFIX:Loon,DOMAIN_HOST:kelee.one,DOMAIN_REGEX:kelee\.one,JQ_ENABLED:true,FILE_SUFFIX:js|conf|snippet|plugin|list|yaml|lpx|lsr|ltx|lcf|txt|json
 #!arguments-desc=[参数设置]\n▪︎ SURGE_SUFFIX: 自定义为Surge转换链接的后戳参数\n▪︎ STASH_SUFFIX: 自定义为Stash转换链接的后戳参数\n▪︎ LOON_SUFFIX: 自定义为Loon转换链接的后戳参数\n▪︎ DOMAIN_HOST: MITM的私有域名（多个用","分隔）\n▪︎ DOMAIN_REGEX: 正则匹配的私有域名（多个用"|"分隔）\n▪︎ JQ_ENABLED: 是否支持jq语法，(true启用/false关闭）\n▪︎ FILE_SUFFIX: 自定义匹配的文件后缀（多个用"|"分隔）\n\n[模块说明]\n⓵ 模块依赖于https://script.hub环境运行,需提前配置\n⓶ 模块限Surge使用,Loon或Stash需自行修改格式使用\n⓷ "SUFFIX"参数按 UA填写,"DOMAIN"参数按域名填写
 

@@ -1,6 +1,6 @@
 #!name=公交净化
 #!desc=应用净化 【来源：https://raw.githubusercontent.com/ddgksf2013/Scripts｜原名：车来了去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Purifying Modules
 
 [URL Rewrite]
 ^https?:\/\/.*chelaile\.net\.cn\/goocity\/flowPos\/listByPos - reject

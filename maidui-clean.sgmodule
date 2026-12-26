@@ -1,6 +1,6 @@
 #!name=埋堆净化
 #!desc=全面净化去片头广告 【来源：作者：@ddgksf2013（模块名标注，无主页）｜原名：埋堆堆去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Purifying Modules
 
 [Rule]
 DOMAIN-SUFFIX,ubixioe.com,REJECT

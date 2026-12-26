@@ -1,6 +1,6 @@
 #!name=微阅净化
 #!desc=应用净化 【来源：https://raw.githubusercontent.com/Maasea/sgmodule｜原名：微信阅读去广告@Maasea｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=Maasea
+#!category=Purifying Modules
 
 [Script]
 WeRead = type=http-response, pattern=https:\/\/i\.weread\.qq\.com\/(book\/(reading[sS]tat|chapterReview)|user\/profile|groups\/readerEntrance|review\/list|mobileSync), script-path=https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/WeRead/weread.js, requires-body=true, max-size=0

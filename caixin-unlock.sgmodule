@@ -1,4 +1,5 @@
 #!name=财新解锁
+#!category=Unlocking Modules
 #!desc=解锁文章正文与收听功能 【来源：https://caixin-surge.pages.dev/surge/caixin-article.js｜原名：财新文章解锁｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 
 [Script]

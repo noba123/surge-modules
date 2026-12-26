@@ -1,4 +1,5 @@
 #!name=京东比价
+#!category=Enhancing Modules
 #!desc=显示历史价格对比 【来源：https://raw.githubusercontent.com/wf021325/qx｜原名：京东比价｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 
 [Script]

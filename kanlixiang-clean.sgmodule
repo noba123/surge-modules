@@ -1,4 +1,4 @@
-#!category=看理想
+#!category=Purifying Modules
 #!name=理想净化
 #!desc=看理想 App：去广告与推广、VIP 与目录处理、音频及下载链路修正；原生视频直接播放、选集切换与进度拖动；会员页与资料页净化。需开启 MITM、重写与脚本；兼容记录及安装说明见仓库 README。 【来源：https://github.com/Aioneas/Surge｜原名：看理想 App：去广告 + VIP 与播放兼容｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 #!author=baby + Aioneas

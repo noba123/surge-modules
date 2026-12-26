@@ -1,4 +1,5 @@
 #!name=红书时间
+#!category=Utilities Modules
 #!desc=在首页 feed 笔记标题前显示生成时间 【来源：作者：rednote-feed-time｜原名：小红书 Feed 时间｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 #!author=rednote-feed-time
 #!system=ios

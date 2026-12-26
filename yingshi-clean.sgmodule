@@ -1,6 +1,6 @@
 #!name=影视净化
 #!desc=去除IOS伪装广告 【来源：作者：@ddgksf2013（模块名标注，无主页）｜原名：影视去广告去广告@ddgksf2013｜本地改动：仅改名，规则/脚本/MITM 原样保留】
-#!category=ddgksf2013
+#!category=Purifying Modules
 
 [Body Rewrite]
 http-response-jq ^http:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,4}(:\d+)?\/api\/v\d\/config\/getConfigList\.do '.data |= map(select(.keyName | test("config\\.(ad|search|recommend)") | not))'

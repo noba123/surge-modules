@@ -1,4 +1,5 @@
 #!name=银行直连
+#!category=Purifying Modules
 #!desc=已复核入口的银行及银联域名优先直连；缓解代理分流异常，非银行 App 全量兼容保证。 【来源：未知（模块头无作者/主页，脚本无远程地址）｜原名：Bank & UnionPay DIRECT｜本地改动：来源未知，仅改名存档，原名见 desc】
 
 # Version: 1.0.3 | Reviewed: 2026-12-07 | Rules: 79
