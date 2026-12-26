@@ -130,7 +130,7 @@ Wang 自用模块仓库：全部模块统一四字命名托管于此，Surge 装
 | 运动解锁 | 运动解锁 | 禁用 | https://raw.githubusercontent.com/89996462/Quantumult-X | [sports-unlock.sgmodule](sports-unlock.sgmodule) |
 | 视频净化 | 视频广告 | 禁用 | https://raw.githubusercontent.com/Yswag/for-own-use | [video-clean.sgmodule](video-clean.sgmodule) |
 | 网络信息 | 网络信息 | 禁用 | https://t.me/zhetengsha | [network-info.sgmodule](network-info.sgmodule) |
-| 红书墨鱼 | 小红书去广告@ddgksf2013 | 启用 | https://ddgksf2013.top/scripts/redbook.ads.js | [rednote-moyu.sgmodule](rednote-moyu.sgmodule) |
+| 红书净化 | 小红书去广告@ddgksf2013 | 启用 | https://ddgksf2013.top/scripts/redbook.ads.js | [rednote-moyu.sgmodule](rednote-moyu.sgmodule) |
 
 ## 说明
 
