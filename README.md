@@ -28,7 +28,7 @@ Wang 自用 Surge 模块仓库：全部模块统一**四字命名**、**四分�
 
 ## 模块一览（126 个，启用 64）
 
-### Purifying Modules（净化，60）
+### Purifying Modules（净化，61）
 
 | 模块 | 原名 | 状态 | 来源 | 安装 |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Wang 自用 Surge 模块仓库：全部模块统一**四字命名**、**四分�
 | 影站网页 | Pornhub网页去广告@ddgksf2013 | 启用 | https://ddgksf2013.top/scripts/pornhub.ads.js | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/pornhub-clean.sgmodule) |
 | 知乎净化 | 知乎去广告@ddgksf2013 | 启用 | https://ddgksf2013.top/scripts/zhihu.ads.js | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/zhihu-clean.sgmodule) |
 | 高德净化 | 高德地图去广告@ddgksf2013 | 启用 | https://raw.githubusercontent.com/ddgksf2013/Scripts | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/amap-clean.sgmodule) |
+| 地图净化 | 百度地图去广告 | 备用 | https://github.com/xingjiu29/BaiduMap（作者杏九） | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/baidu-map-clean.sgmodule) |
 | 红书净化 | 小红书去广告@ddgksf2013 | 启用 | https://ddgksf2013.top/scripts/redbook.ads.js | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/rednote-moyu.sgmodule) |
 | 值买净化 | 什么值得买去广告@ddgksf2013 | 启用 | https://raw.githubusercontent.com/ddgksf2013/Scripts | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/smzdm-clean.sgmodule) |
 | 红果净化 | 红果短剧去广告 | 启用 | https://github.com/zhiaon/Modules | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/hongguo-clean.sgmodule) |
