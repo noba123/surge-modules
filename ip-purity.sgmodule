@@ -1,19 +1,19 @@
 #!name=纯净检测
-#!desc=多源节点 IP 纯净度检测（IPPure + IPLogs + ip-api），请先在参数内选择策略组。 【来源：https://raw.githubusercontent.com/Likhixang/Egerny｜原名：IP 纯净度检测｜本地改动：仅改名，规则/脚本/MITM 原样保留】
 #!category=Enhancing Modules
-#!arguments=Proxy:DIRECT,MarkIP:false
-#!arguments-desc=Proxy: 选择策略组,默认DIRECT | MarkIP: IP 打码(true/false),默认 false
+#!desc=双源 IP 质检（ipbot.net + ipok.io），两个独立开关默认全开；均分仅供参考。 【来源：https://github.com/Likhixang/Egerny｜原名：IP 质检（原 IP 纯净度检测/IPPure，上游已改名 IPCheck）｜本地改动：仅改名，规则/脚本原样保留；2026-12-27 合并上游 IPCheck，替换已失效的 IPPure.js】
+#!arguments=Proxy:DIRECT,MarkIP:false,SHOW_IPBOT:true,SHOW_IPOK:true
+#!arguments-desc=Proxy: 选择策略组,默认DIRECT | MarkIP: IP 打码(true/false),默认 false | SHOW_IPBOT / SHOW_IPOK: 对应来源开关(true/false),默认全开
 
 [Rule]
-# 确保检测请求走选定的代理策略
-DOMAIN-SUFFIX,ippure.com,{{{Proxy}}}
-DOMAIN-SUFFIX,iplogs.com,{{{Proxy}}}
-DOMAIN-SUFFIX,ip-api.com,{{{Proxy}}}
-DOMAIN-SUFFIX,cleanip.io,{{{Proxy}}}
-DOMAIN-SUFFIX,ip.cx,{{{Proxy}}}
+# 脚本自身数据源：内联兜底，规则集未就绪时仍走选定策略
+DOMAIN-SUFFIX,ipbot.net,{{{Proxy}}}
+DOMAIN-SUFFIX,ipok.io,{{{Proxy}}}
+# 其余检测站点（保留全部网站分流）
+RULE-SET,https://raw.githubusercontent.com/Likhixang/Egerny/main/rules/IPCheck.list,{{{Proxy}}}
 
 [Panel]
-IP-Pure = script-name=IP-Pure, title=IP 纯净度, content=刷新中…, style=info, update-interval=300
+IPCheck = script-name=IPCheck, title=IP 质检, content=刷新中…, style=info, update-interval=300
 
 [Script]
-IP-Pure = type=generic, timeout=10, argument={{{MarkIP}}}, script-path=https://raw.githubusercontent.com/Likhixang/Egerny/main/js/IPPure.js
+# 最多 9s + 9s，预留 2s 宿主开销
+IPCheck = type=generic, timeout=20, argument=MarkIP={{{MarkIP}}};SHOW_IPBOT={{{SHOW_IPBOT}}};SHOW_IPOK={{{SHOW_IPOK}}}, script-path=https://raw.githubusercontent.com/Likhixang/Egerny/main/js/IPCheck.js

@@ -68,7 +68,7 @@ Wang 自用 Surge 模块仓库：全部模块统一**四字命名**、**四分�
 | 东财净化 | 东方财富 | 备用 | https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/dongcai-clean.sgmodule) |
 | 五五净化 | 555电影去广告 | 备用 | https://hub.kelee.one | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/movie555-clean.sgmodule) |
 | 优酷去广 | 优酷视频去广告 | 备用 | https://hub.kelee.one | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/youku-clean2.sgmodule) |
-| 体育净化 | 腾讯体育去广告 | 备用 | https://raw.githubusercontent.com/Hey-sayiwanna/TencentSports-Surge | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/tencent-sports.sgmodule) |
+| 体育净化 | Hey腾讯体育！v1.7.0 | 备用 | https://github.com/Hey-sayiwanna/TencentSports-Surge | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/tencent-sports.sgmodule) |
 | 域名拦截 | HTTPDNS拦截器 | 备用 | https://hub.kelee.one | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/httpdns-block.sgmodule) |
 | 夸克净化 | 夸克去广告 | 备用 | https://hub.kelee.one | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/quark-clean.sgmodule) |
 | 广告拦截 | 广告平台拦截器 | 备用 | https://hub.kelee.one | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/ad-platform-block.sgmodule) |
@@ -137,7 +137,7 @@ Wang 自用 Surge 模块仓库：全部模块统一**四字命名**、**四分�
 | 微博增强 | Hey微博！ | 备用 | 作者：Hey-sayiwanna | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/weibo-hey.sgmodule) |
 | 快捷搜索 | 快捷搜索 | 备用 | https://github.com/search?q=$1 | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/quick-search.sgmodule) |
 | 拼多助手 | Hey拼多多！ | 备用 | 作者：Hey-sayiwanna | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/pinduoduo-helper.sgmodule) |
-| 纯净检测 | IP 纯净度检测 | 备用 | https://raw.githubusercontent.com/Likhixang/Egerny | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/ip-purity.sgmodule) |
+| 纯净检测 | IP 质检（原 IP 纯净度检测） | 备用 | https://github.com/Likhixang/Egerny | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/ip-purity.sgmodule) |
 | 解析转换 | 解析转换 | 备用 | 未知（模块头无作者/主页，脚本无远程地址） | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/parse-convert.sgmodule) |
 
 ### Utilities Modules（工具，29）
@@ -182,7 +182,6 @@ Wang 自用 Surge 模块仓库：全部模块统一**四字命名**、**四分�
 |---|---|
 | 毒奶特供 | `https://limbopro.com/Adguard/Adblock4limbo.js`（404，规则部分仍在） |
 | 规则查找 | `surge_findrule.js`（404，备用未启用） |
-| 纯净检测 | `IPPure.js`（404，备用未启用） |
 | 运动解锁 | `AppRaven.js`（404，备用未启用） |
 
 另有 kelee.one 两个脚本返回 403（防盗链，Surge 内可能正常）；个别 raw 脚本偶发 503 为上游限流，稍后重试更新即可。
