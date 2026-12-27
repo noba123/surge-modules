@@ -169,7 +169,6 @@ Wang 自用 Surge 模块仓库：全部模块统一**四字命名**、**四分�
 | 网络信息 | 网络信息 | 备用 | https://t.me/zhetengsha | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/network-info.sgmodule) |
 | 腾讯旧版 | 腾讯视频净化 | 备用 | 作者：TG@ZenMoFiShi | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/tencent-old.sgmodule) |
 | 薯条地图 | 薯条地图 | 备用 | https://NSRingo.github.io/guide/GeoServices/maps | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/maps-geo.sgmodule) |
-| 规则查找 | Surge FindRule | 备用 | https://raw.githubusercontent.com/Keywos/rule | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/find-rule.sgmodule) |
 | 订阅信息 | 订阅信息 | 备用 | https://raw.githubusercontent.com/githubdulong/Script | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/subscription-info.sgmodule) |
 | 路由配置 | router.com | 备用 | Surge 内置 | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/router-config.sgmodule) |
 | 限行查询 | 限行查询 | 备用 | 本地模块（iCloud/本地文件） | [安装](https://cdn.jsdelivr.net/gh/noba123/surge-modules@main/traffic-query.sgmodule) |
@@ -181,7 +180,6 @@ Wang 自用 Surge 模块仓库：全部模块统一**四字命名**、**四分�
 | 模块 | 脚本 |
 |---|---|
 | 毒奶特供 | `https://limbopro.com/Adguard/Adblock4limbo.js`（404，规则部分仍在） |
-| 规则查找 | `surge_findrule.js`（404，备用未启用） |
 | 运动解锁 | `AppRaven.js`（404，备用未启用） |
 
 另有 kelee.one 两个脚本返回 403（防盗链，Surge 内可能正常）；个别 raw 脚本偶发 503 为上游限流，稍后重试更新即可。
