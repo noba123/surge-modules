@@ -1,6 +1,12 @@
 #!name=网盘强修
 #!desc=去开屏、弹窗与首页营销卡；不碰我的页、签到任务与会员卡（基于 yisaings 百度网盘精简，mine 固定关闭） 【来源：https://raw.githubusercontent.com/yisaings/surge｜原名：百度网盘精简·修复版（仓库原稿）｜本地改动：mine 固定关闭，另含多批广告 SDK 域名拦截】
 #!category=Purifying Modules
+[Rule]
+DOMAIN-SUFFIX,antpcdn.com,REJECT
+DOMAIN-SUFFIX,appsflyersdk.com,REJECT
+DOMAIN-SUFFIX,advlion.com,REJECT
+DOMAIN-SUFFIX,adn-plus.com.cn,REJECT
+DOMAIN-SUFFIX,ubixioe.com,REJECT
 [Script]
 百度网盘开屏配置 = type=http-response, pattern=^https://pan\.baidu\.com/api/getsyscfg, requires-body=true, script-path=https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan-ad.js?v=3, argument=splash=true&popup=true&home=true&mine=false, max-size=-1
 百度网盘活动弹窗 = type=http-response, pattern=^https://pan\.baidu\.com/act/api/activityentry, requires-body=true, script-path=https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan-ad.js?v=3, argument=splash=true&popup=true&home=true&mine=false
@@ -8,6 +14,8 @@
 百度网盘金刚区 = type=http-response, pattern=^https://pan\.baidu\.com/feed/kingkongdistrict, requires-body=true, script-path=https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan-ad.js?v=3, argument=splash=true&popup=true&home=true&mine=false
 百度网盘广告配置 = type=http-response, pattern=^https://pan\.baidu\.com/(rest/2\.0/pcs/adv|buy/ad/conf), requires-body=true, script-path=https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan-ad.js?v=3, argument=splash=true&popup=true&home=true&mine=false
 [URL Rewrite]
+^https://pan\.baidu\.com/buy/ad/get _ reject
+^https://pan\.baidu\.com/xep/getcfg _ reject
 ^https://update\.pan\.baidu\.com/statistics _ reject
 ^https://diskapi\.baidu\.com/rest/2\.0/netdisk/log _ reject
 ^https://pan\.baidu\.com/api/operate/trace/set _ reject
