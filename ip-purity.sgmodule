@@ -1,9 +1,9 @@
 #!name=纯净检测
 #!category=Enhancing Modules
 #!icon=https://raw.githubusercontent.com/Likhixang/Egerny/main/icons/IPCheck.png
-#!desc=双源 IP 质检（ipbot.net + ipok.io），两个独立开关默认全开；均分仅供参考。 【来源：https://github.com/Likhixang/Egerny｜原名：IP 质检（原 IP 纯净度检测/IPPure，上游已改名 IPCheck）｜本地改动：仅改名，规则/脚本原样保留；2026-12-27 合并上游 IPCheck，替换已失效的 IPPure.js；2026-12-29 合并上游新增图标】
+#!desc=双源 IP 质检（ipbot.net + ipok.io），两个独立开关默认全开；均分仅供参考。 【来源：https://github.com/Likhixang/Egerny｜原名：IP 质检（原 IP 纯净度检测/IPPure，上游已改名 IPCheck）｜本地改动：仅改名，规则/脚本原样保留；2026-12-27 合并上游 IPCheck，替换已失效的 IPPure.js；2026-12-29 合并上游新增图标；2026-12-31 合并上游参数说明扩写、脚本行新增 Proxy 参数与 script-update-interval=300】
 #!arguments=Proxy:DIRECT,MarkIP:false,SHOW_IPBOT:true,SHOW_IPOK:true
-#!arguments-desc=Proxy: 选择策略组,默认DIRECT | MarkIP: IP 打码(true/false),默认 false | SHOW_IPBOT / SHOW_IPOK: 对应来源开关(true/false),默认全开
+#!arguments-desc=Proxy：Surge 配置里已有的出口策略，默认 DIRECT。\nMarkIP：是否给出口 IP 打码，默认 false。\nSHOW_IPBOT：是否查询 ipbot.net，默认 true。\nSHOW_IPOK：是否查询 ipok.io，默认 true。
 
 [Rule]
 # 脚本自身数据源：内联兜底，规则集未就绪时仍走选定策略
@@ -17,4 +17,4 @@ IPCheck = script-name=IPCheck, title=IP 质检, content=刷新中…, style=info
 
 [Script]
 # 最多 9s + 9s，预留 2s 宿主开销
-IPCheck = type=generic, timeout=20, argument=MarkIP={{{MarkIP}}};SHOW_IPBOT={{{SHOW_IPBOT}}};SHOW_IPOK={{{SHOW_IPOK}}}, script-path=https://raw.githubusercontent.com/Likhixang/Egerny/main/js/IPCheck.js
+IPCheck = type=generic, timeout=20, script-update-interval=300, argument="Proxy={{{Proxy}}};MarkIP={{{MarkIP}}};SHOW_IPBOT={{{SHOW_IPBOT}}};SHOW_IPOK={{{SHOW_IPOK}}}", script-path=https://raw.githubusercontent.com/Likhixang/Egerny/main/js/IPCheck.js
